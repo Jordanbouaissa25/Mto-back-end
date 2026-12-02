@@ -5,7 +5,7 @@ require("../utils/database");
 const mongoose = require('mongoose')
 
 // Si tu veux quand même exécuter le code de connexion global (optionnel)
-// require("../utils/database"); // tu peux conserver ou commenter
+require("../utils/database"); // tu peux conserver ou commenter
 
 /**
  * BEFORE : essayer de se connecter explicitement et rapidement.
